@@ -1000,7 +1000,7 @@ start_containers() {
   fi
 
   # Starting URnetwork container
-  URnetworkImage="bringyour/community-provider:2026.3.23+895075980"
+  URnetworkImage="bringyour/community-provider:2026.3.23-895075980"
   #URnetworkImage="bringyour/community-provider:latest"
   if [[ $UR_AUTH_TOKEN ]]; then
     echo -e "${YELLOW}Starting URnetwork container..${NOCOLOUR}"
